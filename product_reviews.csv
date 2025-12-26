@@ -1,0 +1,501 @@
+review_id,review_text,rating
+1,"This product is amazing, I really loved it!",5
+2,Very good value for money.,4
+3,"This product is amazing, I really loved it!",4
+4,Excellent quality and fast delivery.,4
+5,"Neither good nor bad, just acceptable.",3
+6,Not worth the price at all.,2
+7,"The product is okay, nothing special.",3
+8,Very disappointed with this product.,2
+9,"Highly satisfied, would recommend to others.",5
+10,"The product is okay, nothing special.",3
+11,Works perfectly as described.,5
+12,Decent product for the price.,3
+13,Excellent quality and fast delivery.,5
+14,Very disappointed with this product.,2
+15,Very good value for money.,4
+16,It works fine but could be better.,3
+17,"Average quality, meets expectations.",3
+18,"Terrible experience, would not recommend.",1
+19,Poor quality and waste of money.,1
+20,Excellent quality and fast delivery.,4
+21,Not worth the price at all.,1
+22,"Highly satisfied, would recommend to others.",4
+23,Excellent quality and fast delivery.,4
+24,"Neither good nor bad, just acceptable.",3
+25,Stopped working after a few days.,2
+26,Stopped working after a few days.,2
+27,Decent product for the price.,3
+28,"Average quality, meets expectations.",3
+29,Excellent quality and fast delivery.,4
+30,Works perfectly as described.,4
+31,"Neither good nor bad, just acceptable.",3
+32,"This product is amazing, I really loved it!",5
+33,"This product is amazing, I really loved it!",5
+34,Not worth the price at all.,1
+35,"This product is amazing, I really loved it!",4
+36,It works fine but could be better.,3
+37,Works perfectly as described.,5
+38,Poor quality and waste of money.,1
+39,"Highly satisfied, would recommend to others.",4
+40,"Highly satisfied, would recommend to others.",4
+41,It works fine but could be better.,3
+42,"Average quality, meets expectations.",3
+43,"This product is amazing, I really loved it!",4
+44,"Average quality, meets expectations.",3
+45,"Neither good nor bad, just acceptable.",3
+46,"This product is amazing, I really loved it!",4
+47,Very disappointed with this product.,1
+48,Excellent quality and fast delivery.,5
+49,It works fine but could be better.,3
+50,Decent product for the price.,3
+51,Decent product for the price.,3
+52,"This product is amazing, I really loved it!",5
+53,"The product is okay, nothing special.",3
+54,Not worth the price at all.,2
+55,"This product is amazing, I really loved it!",5
+56,"This product is amazing, I really loved it!",4
+57,Excellent quality and fast delivery.,5
+58,Stopped working after a few days.,2
+59,Very disappointed with this product.,1
+60,Stopped working after a few days.,1
+61,"Neither good nor bad, just acceptable.",3
+62,Poor quality and waste of money.,1
+63,"The product is okay, nothing special.",3
+64,"This product is amazing, I really loved it!",4
+65,"Average quality, meets expectations.",3
+66,"Terrible experience, would not recommend.",2
+67,Stopped working after a few days.,2
+68,Stopped working after a few days.,2
+69,Very good value for money.,5
+70,Poor quality and waste of money.,1
+71,"This product is amazing, I really loved it!",4
+72,"The product is okay, nothing special.",3
+73,"Terrible experience, would not recommend.",1
+74,It works fine but could be better.,3
+75,"Highly satisfied, would recommend to others.",4
+76,"Highly satisfied, would recommend to others.",4
+77,Not worth the price at all.,1
+78,"Highly satisfied, would recommend to others.",4
+79,"Neither good nor bad, just acceptable.",3
+80,"The product is okay, nothing special.",3
+81,Poor quality and waste of money.,1
+82,Stopped working after a few days.,2
+83,Very disappointed with this product.,2
+84,Decent product for the price.,3
+85,"This product is amazing, I really loved it!",4
+86,"Neither good nor bad, just acceptable.",3
+87,"Neither good nor bad, just acceptable.",3
+88,Excellent quality and fast delivery.,4
+89,"This product is amazing, I really loved it!",4
+90,Works perfectly as described.,4
+91,It works fine but could be better.,3
+92,"Average quality, meets expectations.",3
+93,"Highly satisfied, would recommend to others.",4
+94,Poor quality and waste of money.,2
+95,Stopped working after a few days.,1
+96,Poor quality and waste of money.,2
+97,Very disappointed with this product.,2
+98,"Highly satisfied, would recommend to others.",4
+99,"Average quality, meets expectations.",3
+100,Not worth the price at all.,2
+101,Stopped working after a few days.,1
+102,Very good value for money.,4
+103,Not worth the price at all.,2
+104,Very good value for money.,4
+105,"Neither good nor bad, just acceptable.",3
+106,Excellent quality and fast delivery.,5
+107,It works fine but could be better.,3
+108,Not worth the price at all.,2
+109,"Neither good nor bad, just acceptable.",3
+110,Poor quality and waste of money.,1
+111,Very good value for money.,5
+112,"Average quality, meets expectations.",3
+113,"Highly satisfied, would recommend to others.",4
+114,Not worth the price at all.,2
+115,"The product is okay, nothing special.",3
+116,Very good value for money.,4
+117,Stopped working after a few days.,2
+118,Decent product for the price.,3
+119,Decent product for the price.,3
+120,Excellent quality and fast delivery.,5
+121,"Terrible experience, would not recommend.",1
+122,"Highly satisfied, would recommend to others.",5
+123,Stopped working after a few days.,2
+124,"Average quality, meets expectations.",3
+125,Decent product for the price.,3
+126,Very good value for money.,5
+127,It works fine but could be better.,3
+128,Poor quality and waste of money.,2
+129,Decent product for the price.,3
+130,"This product is amazing, I really loved it!",4
+131,Stopped working after a few days.,1
+132,"Terrible experience, would not recommend.",1
+133,"This product is amazing, I really loved it!",4
+134,Excellent quality and fast delivery.,5
+135,Poor quality and waste of money.,1
+136,Very good value for money.,5
+137,"This product is amazing, I really loved it!",4
+138,"The product is okay, nothing special.",3
+139,"This product is amazing, I really loved it!",5
+140,"This product is amazing, I really loved it!",4
+141,Excellent quality and fast delivery.,4
+142,"This product is amazing, I really loved it!",4
+143,Stopped working after a few days.,2
+144,"Terrible experience, would not recommend.",2
+145,It works fine but could be better.,3
+146,"This product is amazing, I really loved it!",5
+147,Works perfectly as described.,4
+148,"Average quality, meets expectations.",3
+149,Not worth the price at all.,2
+150,Poor quality and waste of money.,1
+151,"Terrible experience, would not recommend.",2
+152,Poor quality and waste of money.,1
+153,Very disappointed with this product.,1
+154,"This product is amazing, I really loved it!",4
+155,Decent product for the price.,3
+156,It works fine but could be better.,3
+157,It works fine but could be better.,3
+158,"Terrible experience, would not recommend.",2
+159,"Average quality, meets expectations.",3
+160,"This product is amazing, I really loved it!",5
+161,Excellent quality and fast delivery.,5
+162,Decent product for the price.,3
+163,Decent product for the price.,3
+164,Works perfectly as described.,5
+165,Very good value for money.,4
+166,"Highly satisfied, would recommend to others.",5
+167,Very disappointed with this product.,2
+168,Stopped working after a few days.,1
+169,Poor quality and waste of money.,2
+170,Decent product for the price.,3
+171,Excellent quality and fast delivery.,5
+172,Decent product for the price.,3
+173,"Terrible experience, would not recommend.",1
+174,It works fine but could be better.,3
+175,"This product is amazing, I really loved it!",4
+176,Poor quality and waste of money.,1
+177,Excellent quality and fast delivery.,4
+178,Excellent quality and fast delivery.,4
+179,It works fine but could be better.,3
+180,"Highly satisfied, would recommend to others.",5
+181,"This product is amazing, I really loved it!",4
+182,"Average quality, meets expectations.",3
+183,Decent product for the price.,3
+184,"This product is amazing, I really loved it!",5
+185,"This product is amazing, I really loved it!",5
+186,Works perfectly as described.,4
+187,Stopped working after a few days.,2
+188,"Highly satisfied, would recommend to others.",5
+189,"Highly satisfied, would recommend to others.",4
+190,"Average quality, meets expectations.",3
+191,"This product is amazing, I really loved it!",5
+192,Excellent quality and fast delivery.,4
+193,Very good value for money.,5
+194,Excellent quality and fast delivery.,5
+195,"This product is amazing, I really loved it!",4
+196,Very good value for money.,4
+197,Poor quality and waste of money.,2
+198,"Terrible experience, would not recommend.",1
+199,Decent product for the price.,3
+200,Decent product for the price.,3
+201,"Neither good nor bad, just acceptable.",3
+202,"This product is amazing, I really loved it!",4
+203,Very good value for money.,4
+204,Very disappointed with this product.,2
+205,"This product is amazing, I really loved it!",5
+206,"Terrible experience, would not recommend.",1
+207,Excellent quality and fast delivery.,4
+208,Stopped working after a few days.,2
+209,Decent product for the price.,3
+210,Works perfectly as described.,5
+211,Very good value for money.,5
+212,Stopped working after a few days.,1
+213,"This product is amazing, I really loved it!",5
+214,Not worth the price at all.,1
+215,Very good value for money.,5
+216,"Terrible experience, would not recommend.",1
+217,Poor quality and waste of money.,1
+218,Decent product for the price.,3
+219,Excellent quality and fast delivery.,5
+220,"Neither good nor bad, just acceptable.",3
+221,"Terrible experience, would not recommend.",2
+222,"Terrible experience, would not recommend.",2
+223,"Terrible experience, would not recommend.",2
+224,It works fine but could be better.,3
+225,"Average quality, meets expectations.",3
+226,Works perfectly as described.,4
+227,Very good value for money.,5
+228,It works fine but could be better.,3
+229,Decent product for the price.,3
+230,"Neither good nor bad, just acceptable.",3
+231,Not worth the price at all.,1
+232,Stopped working after a few days.,1
+233,"Terrible experience, would not recommend.",1
+234,It works fine but could be better.,3
+235,"This product is amazing, I really loved it!",4
+236,"Terrible experience, would not recommend.",1
+237,"Average quality, meets expectations.",3
+238,"The product is okay, nothing special.",3
+239,"Average quality, meets expectations.",3
+240,Not worth the price at all.,2
+241,Very good value for money.,5
+242,"Terrible experience, would not recommend.",1
+243,"Terrible experience, would not recommend.",2
+244,"Terrible experience, would not recommend.",2
+245,Very good value for money.,5
+246,"This product is amazing, I really loved it!",5
+247,Decent product for the price.,3
+248,Very disappointed with this product.,2
+249,Not worth the price at all.,1
+250,"Neither good nor bad, just acceptable.",3
+251,"This product is amazing, I really loved it!",4
+252,Very disappointed with this product.,1
+253,Very good value for money.,5
+254,Works perfectly as described.,4
+255,"Neither good nor bad, just acceptable.",3
+256,Poor quality and waste of money.,2
+257,Decent product for the price.,3
+258,Decent product for the price.,3
+259,Not worth the price at all.,2
+260,Very good value for money.,5
+261,Stopped working after a few days.,2
+262,Very good value for money.,5
+263,"Terrible experience, would not recommend.",1
+264,"Highly satisfied, would recommend to others.",5
+265,"The product is okay, nothing special.",3
+266,"Terrible experience, would not recommend.",2
+267,Stopped working after a few days.,2
+268,"Terrible experience, would not recommend.",2
+269,Poor quality and waste of money.,2
+270,Decent product for the price.,3
+271,"Highly satisfied, would recommend to others.",4
+272,"Highly satisfied, would recommend to others.",4
+273,"The product is okay, nothing special.",3
+274,Not worth the price at all.,1
+275,It works fine but could be better.,3
+276,Decent product for the price.,3
+277,Very good value for money.,5
+278,"Highly satisfied, would recommend to others.",5
+279,It works fine but could be better.,3
+280,"This product is amazing, I really loved it!",4
+281,Poor quality and waste of money.,1
+282,Not worth the price at all.,1
+283,Decent product for the price.,3
+284,"The product is okay, nothing special.",3
+285,"This product is amazing, I really loved it!",5
+286,Decent product for the price.,3
+287,Works perfectly as described.,5
+288,"Highly satisfied, would recommend to others.",4
+289,It works fine but could be better.,3
+290,Stopped working after a few days.,1
+291,It works fine but could be better.,3
+292,Decent product for the price.,3
+293,"Highly satisfied, would recommend to others.",4
+294,"Neither good nor bad, just acceptable.",3
+295,Very good value for money.,5
+296,"Highly satisfied, would recommend to others.",5
+297,Poor quality and waste of money.,1
+298,Decent product for the price.,3
+299,Decent product for the price.,3
+300,Very disappointed with this product.,2
+301,Not worth the price at all.,2
+302,It works fine but could be better.,3
+303,"Neither good nor bad, just acceptable.",3
+304,Excellent quality and fast delivery.,4
+305,"The product is okay, nothing special.",3
+306,"Highly satisfied, would recommend to others.",5
+307,Excellent quality and fast delivery.,4
+308,"Neither good nor bad, just acceptable.",3
+309,"Neither good nor bad, just acceptable.",3
+310,It works fine but could be better.,3
+311,Not worth the price at all.,1
+312,Works perfectly as described.,5
+313,Very good value for money.,5
+314,Works perfectly as described.,5
+315,Stopped working after a few days.,2
+316,"Neither good nor bad, just acceptable.",3
+317,"Terrible experience, would not recommend.",1
+318,It works fine but could be better.,3
+319,"The product is okay, nothing special.",3
+320,Works perfectly as described.,4
+321,Excellent quality and fast delivery.,5
+322,"This product is amazing, I really loved it!",4
+323,Very disappointed with this product.,1
+324,Poor quality and waste of money.,2
+325,"Average quality, meets expectations.",3
+326,Not worth the price at all.,2
+327,"Average quality, meets expectations.",3
+328,Very good value for money.,4
+329,Very disappointed with this product.,1
+330,Very disappointed with this product.,2
+331,"Neither good nor bad, just acceptable.",3
+332,"Terrible experience, would not recommend.",1
+333,Works perfectly as described.,4
+334,"Neither good nor bad, just acceptable.",3
+335,"Neither good nor bad, just acceptable.",3
+336,Very disappointed with this product.,2
+337,Poor quality and waste of money.,2
+338,Excellent quality and fast delivery.,4
+339,"Average quality, meets expectations.",3
+340,Not worth the price at all.,2
+341,"Neither good nor bad, just acceptable.",3
+342,"Terrible experience, would not recommend.",2
+343,It works fine but could be better.,3
+344,"This product is amazing, I really loved it!",4
+345,Excellent quality and fast delivery.,5
+346,Works perfectly as described.,5
+347,Not worth the price at all.,1
+348,Very good value for money.,4
+349,Very disappointed with this product.,1
+350,"Neither good nor bad, just acceptable.",3
+351,"Highly satisfied, would recommend to others.",5
+352,It works fine but could be better.,3
+353,"Highly satisfied, would recommend to others.",4
+354,"Neither good nor bad, just acceptable.",3
+355,It works fine but could be better.,3
+356,It works fine but could be better.,3
+357,Decent product for the price.,3
+358,"Highly satisfied, would recommend to others.",4
+359,Excellent quality and fast delivery.,5
+360,"This product is amazing, I really loved it!",4
+361,"This product is amazing, I really loved it!",5
+362,"This product is amazing, I really loved it!",5
+363,Not worth the price at all.,1
+364,"This product is amazing, I really loved it!",4
+365,Excellent quality and fast delivery.,5
+366,Stopped working after a few days.,2
+367,It works fine but could be better.,3
+368,"This product is amazing, I really loved it!",4
+369,Stopped working after a few days.,1
+370,"Average quality, meets expectations.",3
+371,Decent product for the price.,3
+372,"Average quality, meets expectations.",3
+373,"This product is amazing, I really loved it!",4
+374,Stopped working after a few days.,2
+375,It works fine but could be better.,3
+376,It works fine but could be better.,3
+377,"Average quality, meets expectations.",3
+378,It works fine but could be better.,3
+379,Very disappointed with this product.,1
+380,Stopped working after a few days.,2
+381,It works fine but could be better.,3
+382,Not worth the price at all.,2
+383,"The product is okay, nothing special.",3
+384,"The product is okay, nothing special.",3
+385,"The product is okay, nothing special.",3
+386,Decent product for the price.,3
+387,"The product is okay, nothing special.",3
+388,"Neither good nor bad, just acceptable.",3
+389,Not worth the price at all.,2
+390,"Neither good nor bad, just acceptable.",3
+391,Excellent quality and fast delivery.,4
+392,Excellent quality and fast delivery.,4
+393,It works fine but could be better.,3
+394,"Average quality, meets expectations.",3
+395,"Average quality, meets expectations.",3
+396,"Highly satisfied, would recommend to others.",4
+397,Decent product for the price.,3
+398,Decent product for the price.,3
+399,Very disappointed with this product.,1
+400,Excellent quality and fast delivery.,4
+401,"The product is okay, nothing special.",3
+402,"The product is okay, nothing special.",3
+403,Very good value for money.,5
+404,"Average quality, meets expectations.",3
+405,Stopped working after a few days.,2
+406,Very good value for money.,4
+407,Stopped working after a few days.,2
+408,Very disappointed with this product.,1
+409,"Highly satisfied, would recommend to others.",5
+410,"The product is okay, nothing special.",3
+411,Poor quality and waste of money.,1
+412,Decent product for the price.,3
+413,Poor quality and waste of money.,1
+414,Decent product for the price.,3
+415,It works fine but could be better.,3
+416,Decent product for the price.,3
+417,Stopped working after a few days.,2
+418,"Highly satisfied, would recommend to others.",5
+419,"The product is okay, nothing special.",3
+420,"Average quality, meets expectations.",3
+421,"Terrible experience, would not recommend.",1
+422,Works perfectly as described.,5
+423,"Highly satisfied, would recommend to others.",4
+424,Works perfectly as described.,4
+425,"Highly satisfied, would recommend to others.",4
+426,Not worth the price at all.,2
+427,"This product is amazing, I really loved it!",5
+428,Stopped working after a few days.,1
+429,"This product is amazing, I really loved it!",5
+430,"This product is amazing, I really loved it!",4
+431,"Average quality, meets expectations.",3
+432,Not worth the price at all.,1
+433,Works perfectly as described.,5
+434,Excellent quality and fast delivery.,4
+435,Works perfectly as described.,4
+436,Stopped working after a few days.,2
+437,"This product is amazing, I really loved it!",5
+438,"Highly satisfied, would recommend to others.",4
+439,"Neither good nor bad, just acceptable.",3
+440,Very disappointed with this product.,2
+441,"Average quality, meets expectations.",3
+442,Very disappointed with this product.,2
+443,"Neither good nor bad, just acceptable.",3
+444,Decent product for the price.,3
+445,Not worth the price at all.,2
+446,It works fine but could be better.,3
+447,"The product is okay, nothing special.",3
+448,Poor quality and waste of money.,2
+449,Excellent quality and fast delivery.,5
+450,"The product is okay, nothing special.",3
+451,"The product is okay, nothing special.",3
+452,"Highly satisfied, would recommend to others.",5
+453,Decent product for the price.,3
+454,Decent product for the price.,3
+455,Stopped working after a few days.,2
+456,Works perfectly as described.,5
+457,Excellent quality and fast delivery.,4
+458,Very disappointed with this product.,1
+459,"Terrible experience, would not recommend.",2
+460,"Average quality, meets expectations.",3
+461,"This product is amazing, I really loved it!",5
+462,"This product is amazing, I really loved it!",4
+463,It works fine but could be better.,3
+464,"Average quality, meets expectations.",3
+465,Stopped working after a few days.,1
+466,Works perfectly as described.,5
+467,"Highly satisfied, would recommend to others.",5
+468,Not worth the price at all.,1
+469,Excellent quality and fast delivery.,4
+470,Decent product for the price.,3
+471,"Terrible experience, would not recommend.",1
+472,"The product is okay, nothing special.",3
+473,Poor quality and waste of money.,1
+474,"Highly satisfied, would recommend to others.",5
+475,"Highly satisfied, would recommend to others.",4
+476,"Neither good nor bad, just acceptable.",3
+477,Decent product for the price.,3
+478,"This product is amazing, I really loved it!",5
+479,"Average quality, meets expectations.",3
+480,Very good value for money.,5
+481,Decent product for the price.,3
+482,Stopped working after a few days.,1
+483,Not worth the price at all.,2
+484,"This product is amazing, I really loved it!",5
+485,Works perfectly as described.,5
+486,"This product is amazing, I really loved it!",4
+487,Excellent quality and fast delivery.,5
+488,Works perfectly as described.,4
+489,Very good value for money.,4
+490,"The product is okay, nothing special.",3
+491,"Neither good nor bad, just acceptable.",3
+492,"Average quality, meets expectations.",3
+493,Not worth the price at all.,1
+494,"Neither good nor bad, just acceptable.",3
+495,Not worth the price at all.,1
+496,"This product is amazing, I really loved it!",5
+497,"Terrible experience, would not recommend.",2
+498,"The product is okay, nothing special.",3
+499,Stopped working after a few days.,2
+500,It works fine but could be better.,3
